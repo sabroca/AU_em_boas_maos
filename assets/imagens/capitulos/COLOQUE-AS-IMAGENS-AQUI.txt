@@ -1,1 +1,0 @@
-Coloque aqui as imagens desta categoria e atualize os caminhos src nos arquivos HTML.
